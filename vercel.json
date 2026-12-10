@@ -4,18 +4,21 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "https://connected-context-greatest-classic.trycloudflare.com/oeuvre/"
+      "destination": "https://teaching-costs-provider-stories.trycloudflare.com/oeuvre/"
     },
     {
       "source": "/:path*",
-      "destination": "https://connected-context-greatest-classic.trycloudflare.com/:path*"
+      "destination": "https://teaching-costs-provider-stories.trycloudflare.com/:path*"
     }
   ],
   "headers": [
     {
       "source": "/:path*",
       "headers": [
-        { "key": "Cache-Control", "value": "no-store" }
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
       ]
     }
   ]
